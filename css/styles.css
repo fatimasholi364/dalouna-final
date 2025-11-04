@@ -1,0 +1,131 @@
+/*
+  css/styles.css
+  Student Name: فاطمة احمد تحسين شولي
+  Student Id: 12442469
+*/
+
+:root {
+  --bg: #faf7f2;
+  --text: #184b4f;
+  --muted: #6b6b6b;
+  --brand: #216869;
+  --brand-2: #49a078;
+  --card: #ffffff;
+  --border: #e9e3db;
+  --accent: #f28482;
+}
+
+/* إعداد الصفحة العامة */
+body {
+  margin: 0;
+  font-family: "Rubik", sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.6;
+}
+
+/* الروابط */
+a {
+  color: var(--brand);
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* الرأس */
+header {
+  background: var(--brand);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+
+header h1 {
+  margin: 0;
+}
+
+nav a {
+  color: white;
+  margin-left: 1rem;
+  font-weight: bold;
+}
+
+/* خلفية الـ Hero */
+.hero {
+  background: url("../images/bg.jpg") center/cover no-repeat;
+  color: white;
+  text-align: center;
+  padding: 120px 20px;
+  border-radius: 10px;
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+}
+
+.hero button {
+  background: var(--brand);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.hero button:hover {
+  background: var(--brand-2);
+}
+
+/* الأقسام */
+section {
+  margin: 40px auto;
+  max-width: 900px;
+  padding: 0 20px;
+}
+
+h2 {
+  color: var(--brand);
+  border-bottom: 2px solid var(--border);
+  padding-bottom: 5px;
+}
+
+/* القائمة */
+ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+/* خلفية قسم Find Us */
+#find-us {
+  background: url("../images/map.jpg") center/cover no-repeat;
+  color: white;
+  text-align: center;
+  border-radius: 10px;
+  padding: 80px 20px;
+  text-shadow: 0 1px 3px rgba(0,0,0,0.6);
+}
+
+/* الفوتر */
+footer {
+  background: var(--brand);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+footer a {
+  color: var(--accent);
+  font-weight: bold;
+}
+footer a:hover {
+  text-decoration: underline;
+}
+
